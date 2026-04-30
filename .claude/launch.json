@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wetzlar-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Users\\nikpe\\Documents\\CLAUDE CODE\\wetzlar-tattoo-convention",
+      "port": 3000
+    }
+  ]
+}
